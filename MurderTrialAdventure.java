@@ -6,12 +6,18 @@ public class MurderTrialAdventure {
     private static Scanner scanner = new Scanner(System.in);
     private static List<String> courtRecord = new ArrayList<>();
     private static int credibility = 3;
+    public static String name;
 
     public static void main(String[] args) {
         printHeader("TURNABOUT MIDNIGHT: THE STUDY MURDER");
+        System.out.print("Enter your name: ");
+        name = scanner.nextLine(); // Read a full line of text
+
+        System.out.println("Welcome, " + name + ".");
+
         System.out.println("Victim: Lady Sarah Caron, a wealthy art collector.");
         System.out.println("Defendant: Louis, her son, found holding the murder weapon.");
-        System.out.println("As her defense attorney, you have one chance to find the truth.");
+        System.out.println("As his defense attorney, you have one chance to find the truth.");
         
         courtRecord.add("Autopsy Report (Time of death: 10:00 PM - 10:30 PM; Cause: Blunt force to back of head)");
         System.out.println("\n>> Added 'Autopsy Report' to your Court Record.");
@@ -146,19 +152,19 @@ public class MurderTrialAdventure {
         System.out.println("\n>> HOLD IT! <<");
         switch (statementIndex) {
             case 0:
-                System.out.println("You: 'Was Lady Caron alone when you served the tea?'");
+                System.out.println(name + ": 'Was Lady Caron alone when you served the tea?'");
                 System.out.println("Whitaker: 'Yes, completely alone. She seemed apprehensive about something. I believe she was figuring out the details of Louis's tuition.'");
                 break;
             case 1:
-                System.out.println("You: 'Are you certain about the time?'");
+                System.out.println(name + ": 'Are you certain about the time?'");
                 System.out.println("Whitaker: 'Certain indeed! The grandfather clock in the hall chimed the quarter-hour.'");
                 break;
             case 2:
-                System.out.println("You: 'Couldn't someone else have dropped the weapon before she arrived?'");
+                System.out.println((name + ": 'Couldn't someone else have dropped the weapon before he arrived?'");
                 System.out.println("Whitaker: 'Impossible! The room was sealed tight until I opened the door!'");
                 break;
             case 3:
-                System.out.println("You: 'Wait—she ran out the balcony doors? Did you close them afterward?'");
+                System.out.println((name + ": 'Wait—she ran out the balcony doors? Did you close them afterward?'");
                 System.out.println("Whitaker: 'No! I rushed straight to the phone to call the police. Nobody touched those doors!'");
                 break;
         }
@@ -190,10 +196,10 @@ public class MurderTrialAdventure {
         // Winning condition: Statement 4 (index 3) + Wet Floor & Curtains
         if (statementIndex == 3 && selectedEvidence.startsWith("Wet Floor & Curtains")) {
             System.out.println("You point dramatically across the courtroom!");
-            System.out.println("You: 'Your testimony has a fatal flaw, Mr. Whitaker!'");
-            System.out.println("You: 'You claim Louis fled through the balcony doors at 10:15 PM—and that nobody touched them afterward!'");
-            System.out.println("You: 'Yet the rain didn't start until 10:45 PM, and the floor inside is soaked! Someone closed those doors AFTER the rain began!'");
-            System.out.println("You: 'Louis was already in police custody by 10:30 PM. Only YOU were left in the house to lock the balcony—after staging the scene!'");
+            System.out.println((name + ": 'Your testimony has a fatal flaw, Mr. Whitaker!'");
+            System.out.println((name + ": 'You claim Louis fled through the balcony doors at 10:15 PM—and that nobody touched them afterward!'");
+            System.out.println((name + ": 'Yet the rain didn't start until 10:45 PM, and the floor inside is soaked! Someone closed those doors AFTER the rain began!'");
+            System.out.println((name + ": 'Louis was already in police custody by 10:30 PM. Only YOU were left in the house to lock the balcony—after staging the scene!'");
             pause();
             return true;
         } else {
