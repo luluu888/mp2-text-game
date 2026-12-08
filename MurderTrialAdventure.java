@@ -162,7 +162,7 @@ public class MurderTrialAdventure {
                 System.out.println("Whitaker: 'Impossible! The room was sealed tight until I opened the door!'");
                 break;
             case 3:
-                System.out.println(name + ": 'Wait—she ran out the balcony doors? Did you close them afterward?'");
+                System.out.println(name + ": 'Wait—he ran out the balcony doors? Did you close them afterward?'");
                 System.out.println("Whitaker: 'No! I rushed straight to the phone to call the police. Nobody touched those doors!'");
                 break;
         }
